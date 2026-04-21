@@ -1,7 +1,7 @@
+import os
 from openai import OpenAI
-import requests
 
-client = OpenAI(api_key="YOUR_API_KEY")
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 
 def retrieve_context(data):
